@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-07",
  "ng": 0,
  "items": {
   "RSウイルスのワクチン（母子免疫）": {
-   "when": "妊娠28週0日〜36週6日のあいだに、妊娠ごとに1回",
+   "when": "妊娠28週0日〜36週6日のあいだに、1回",
    "points": [
     "ママが受けると、おなかの赤ちゃんに抵抗力（抗体）が届いて、生まれてすぐの赤ちゃんがRSウイルスで重くなるのを防ぐためのワクチンです。",
-    "2026年4月から定期接種（無料）になりました。",
-    "受けてから14日以内に生まれると、効き目が十分に出ないことがあります。いつ受けるかは、妊婦健診のときに産院で相談を。",
-    "予診票は市区町村から届きます。里帰り先で受けたいときは、2週間くらい前までに市区町村に申しこみが必要なことが多いです。"
+    "2026年度から、定期接種（無料）になりました。",
+    "受けてから14日以内に生まれると、効き目が十分に出ないことがあります。妊娠38週6日までに出産予定の方は、医師に相談してください。",
+    "予診票や受け方は自治体によって異なります。お住まいの市町村の窓口や、かかりつけの産院で確認しましょう。"
    ],
    "src": [
     [
@@ -16,8 +16,8 @@
      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/rs/index.html"
     ]
    ],
-   "upd": "2026-10-29",
-   "why": "受けてから14日以内に生まれたときの注意を足しました"
+   "upd": "2026-12-07",
+   "why": "「2026年4月」を「2026年度」に修正し、里帰り出産に関する記述を公式ページの内容に合わせて「自治体によって異なるため確認が必要」という表現に変更しました。また、妊娠38週6日までに出産予定の場合の注意書きを追記しました。"
   },
   "生後2か月から始まります": {
    "when": "はじめての予防接種は生後2か月",
@@ -59,7 +59,7 @@
   }
  },
  "hash": {
-  "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/rs/index.html": "0bb0abcc4ed33fdec93079a1f6cb4d8336e6b7fc",
+  "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/rs/index.html": "b3158d553ebd61d81a4f02334987a64c037974b5",
   "https://id-info.jihs.go.jp/relevant/vaccine/topics/040/schedule.html": "3d53bde17f6b87b7614442e77705e3ecb571995a",
   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/dpt-ipv-hib/index.html": "5341c48184540dbcd0821e1c7278321edad06c50",
   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/mr/index.html": "bb4aeb1ced9958c4f653229ab495f03c618a4789"
